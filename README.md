@@ -36,3 +36,51 @@ Klik logo sampah untuk menghapus data bus yang sudah dibuat.
 * AppBar
 * SafeArea
 
+### 2. Layout
+* Column
+* Row
+* Container
+* Expanded
+* Padding
+* SizedBox
+* ListView.builder
+* Card
+
+### 3. Input & Form
+* Form
+* TextFormField
+* DropdownButtonFormField
+* ElevatedButton
+* IconButton
+
+### 4. Navigasi
+* Navigator
+* MaterialPageRoute
+
+### 5. State Management  
+* Provider
+* ChangeNotifier
+* Consumer
+
+### 6. Styling
+* BoxDecoration
+* BorderRadius
+* TextStyle
+* ThemeData
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
