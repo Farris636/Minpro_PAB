@@ -1,16 +1,38 @@
-# manajemen_data_bus
+# Manajemen_Data_Bus
 
-A new Flutter project.
+## Deskripsi Aplikasi
+Manajemen Data Bus adalah aplikasi berbasis Flutter yang digunakan untuk mengelola data bus secara digital dan terstruktur. Aplikasi ini membantu dalam proses pencatatan, pengelolaan, serta monitoring data kendaraan bus agar lebih efisien dan mudah diakses.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+## Fitur Aplikasi
 
-A few resources to get you started if this is your first Flutter project:
+### 1. Menampilkan Data Bus (Read)
+* Home page
+<img width="399" height="854" alt="image" src="https://github.com/user-attachments/assets/400ef874-b08c-4c6e-9ad8-6219700d4924" />
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Fleet Page
+<img width="402" height="859" alt="image" src="https://github.com/user-attachments/assets/36d0aaf8-73c9-4dc9-ac30-7c6b442eb0b8" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 2. Menambahkan Data Bus (Create)
+<img width="402" height="861" alt="image" src="https://github.com/user-attachments/assets/197d9f7e-8f16-4ee0-9747-ff6072b44e63" />
+
+### 3. Mengubah Data Bus (Update)
+<img width="399" height="858" alt="image" src="https://github.com/user-attachments/assets/942459cf-9dad-4395-89ab-1487872b0168" />
+
+### 4. Menghapus Data Bus (Delete)
+<img width="402" height="856" alt="image" src="https://github.com/user-attachments/assets/69a43d22-7d70-4c20-8751-fecf288cd3ad" />
+
+Klik logo sampah untuk menghapus data bus yang sudah dibuat.
+
+### 5. State Management
+* Menggunakan Provider
+* Data otomatis diperbarui ketika terjadi perubahan
+
+
+## Widget yang Digunakan
+### 1. Struktur Dasar
+* MaterialApp
+* Scaffold
+* AppBar
+* SafeArea
+
